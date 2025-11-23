@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #1c1c1c, #111);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #fff;
+    text-shadow: 2px 2px 10px #ff7f50;
+    margin-bottom: 30px;
+}
+
+#input {
+    max-width: 500px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+}
+
+input:focus {
+    box-shadow: 0 0 10px #00d4ff;
+    border: 2px solid #00d4ff;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-radius: 50px;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+.todo_container {
+    max-width: 520px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+#ul {
+    list-style: none;
+    padding: 0;
+}
+
+#ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    margin-top: 15px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: transform 0.2s, background 0.2s;
+    color: #fff; 
+    font-size: 1rem;
+}
+
+#ul li:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+.task-icons {
+    display: flex;
+    gap: 15px; 
+}
+
+#ul li i {
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: color 0.2s, transform 0.2s;
+}
+
+#ul li i.edit {
+    color: #00d4ff;
+}
+
+#ul li i.delete {
+    color: #ff4d6d;
+}
+
+#ul li i:hover.edit {
+    color: #00a3cc;
+    transform: scale(1.2);
+}
+
+#ul li i:hover.delete {
+    color: #ff0000;
+    transform: scale(1.2);
+}
+
+
+@media (max-width: 576px) {
+    #input, .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .input-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .todo_container {
+        padding: 0 15px;
+    }
+}
